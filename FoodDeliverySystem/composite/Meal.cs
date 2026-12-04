@@ -1,12 +1,7 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿using System.Collections.Generic;
+using System.Linq;
 
 namespace FoodDeliverySystem;
-
-
-using System.Collections.Generic;
-using System.Linq;
 
 public class Meal : IMenuComponent
 {
@@ -47,4 +42,3 @@ public class Meal : IMenuComponent
         return items.Sum(item => item.GetPrice());
     }
 }
-
