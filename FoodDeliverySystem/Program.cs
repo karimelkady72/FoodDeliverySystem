@@ -1,11 +1,23 @@
+using FoodDeliverySystem.WebUI;
+
 namespace FoodDeliverySystem;
 
 class Program
 {
     static void Main(string[] args)
     {
-        Console.WriteLine("=== Order Details ===");
+        Console.WriteLine("1 - Run Console Demo");
+        Console.WriteLine("2 - Run GUI (Web Interface)");
+        Console.Write("Choose: ");
+        var choice = Console.ReadLine();
 
+        if (choice == "2")
+        {
+            WebServer.Start();
+            return;
+        }
+
+        Console.WriteLine("=== Order Details ===");
         var facade = new OrderFacade();
 
         Meal meal = facade.CreateMealFromCategory(MealCategory.FastFood);
